@@ -31,7 +31,7 @@ Bugs and features I shipped into widely-used Go libraries:
 - **[urfave/cli](https://github.com/urfave/cli)** ([#2328](https://github.com/urfave/cli/pull/2328)). Most-used CLI framework in Go. Pinned down the empty-positional-after-flag case with a regression test I ran into writing a different tool.
 - **[gocolly/colly](https://github.com/gocolly/colly)** ([#873](https://github.com/gocolly/colly/pull/873)). Web scraping framework. Dropped a deprecated `rand.Seed` call from `httpBackend.Init` that started warning under Go 1.20+.
 
-**145 merged PRs across 96 repos**, including openstates-scrapers, pgx, uutils/coreutils, urfave/cli, kong, sqlglot, and simonw/llm-anthropic. [Full list](https://github.com/search?q=author%3Ac-tonneslan+is%3Apr+is%3Amerged&type=pullrequests).
+**150+ merged PRs across 100+ repos**, including openstates-scrapers, pgx, uutils/coreutils, urfave/cli, kong, sqlglot, and simonw/llm-anthropic. [Full list](https://github.com/search?q=author%3Ac-tonneslan+is%3Apr+is%3Amerged&type=pullrequests).
 
 ## Links
 
