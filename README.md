@@ -4,6 +4,7 @@ Open to remote software engineering roles. Reach me at cst0520@gmail.com.
 
 ## AI / LLM work
 
+- **[transit-agent](https://github.com/c-tonneslan/transit-agent)**: a SEPTA rider assistant that combines hybrid RAG over schedule data with tool calls to live SEPTA APIs. It runs on Claude or free on a local model through Ollama. A 25-question eval measures tool choice, retrieval, and answer correctness: qwen3:8b scores 88% correct answers, against 64% for a keyword baseline.
 - **[civic-rag](https://github.com/c-tonneslan/civic-rag)**: hybrid RAG (BM25 plus dense embeddings in SQLite) over Philadelphia City Council records from Legistar. Answers cite their sources and are generated with Claude.
 - **[rageval](https://github.com/c-tonneslan/rageval)**: a RAG evaluation harness. Point it at your pipeline and a JSONL gold set, and it reports hit@k, MRR, faithfulness, citation precision, correctness, latency, and cost.
 - **[agent-eval](https://github.com/c-tonneslan/agent-eval)**: an agent evaluation framework built from scratch. A plain ReAct loop on the Anthropic SDK (no LangChain) runs 21 tool-use tasks scored by LLM-as-judge. It logs every trajectory, classifies failure modes, and checks the judge against human scores.
@@ -12,6 +13,8 @@ Open to remote software engineering roles. Reach me at cst0520@gmail.com.
 
 ## Selected projects
 
+- **[hookshot](https://github.com/c-tonneslan/hookshot)**: a reliable webhook delivery service in Go. It uses a Postgres `SKIP LOCKED` queue with leases, retries with jittered backoff, a circuit breaker, HMAC signatures, and Prometheus/Grafana. A chaos test kills worker processes mid-delivery and loses nothing (2,000 of 2,000 events delivered exactly once, 3 runs out of 3). Load testing found and fixed three Postgres bottlenecks.
+- **[merge-odds](https://github.com/c-tonneslan/merge-odds)**: a Chrome extension that shows on GitHub pages whether a repo really merges outside contributors' PRs, which beginner issues are unclaimed, and whether an issue already has a PR. It corrects GitHub's own contributor labels, which make company repos look open to outsiders: VS Code goes from 91% to just 3 of its last 100 PRs coming from outsiders.
 - **[civic-philly](https://github.com/c-tonneslan/civic-philly)**: a map of every active housing development, zoning permit, transit project, and capital investment in Philadelphia, joined to census tracts, council districts, property owners, and displacement signals. It also has a public JSON API, RSS feeds for each district, and weekly email digests. Next.js, MapLibre, and PostGIS.
 - **[septa-live](https://github.com/c-tonneslan/septa-live)**: a live map of every SEPTA train, with delays, next arrivals, and system alerts.
 - **[fourth-down-audit](https://github.com/c-tonneslan/fourth-down-audit)**: grades every NFL 4th-down call from 2018 to 2024. An XGBoost win-probability model trained on 300k plays comes within 0.3% of nflfastR's own model on log-loss, and each coach's score has a bootstrap confidence interval.
